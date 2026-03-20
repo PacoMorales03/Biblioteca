@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+    <libro id="1" isbn="253724G">
+        <titulo>Harry Potter y la Piedra Filosofal</titulo>
+        <autor>J. K. Rowling</autor>
+        <anio>1997</anio>
+        <genero>Fantasia</genero>
+        <disponible>True</disponible>
+        <prestamos>
+            <prestamo id="1" usuario="Maria" fecha="2026/02/26" dias="7"/>
+            <prestamo id="2" usuario="Pepe" fecha="2026/02/26" dias="5"/>
+        </prestamos>
+    </libro>
+    <libro id="2" isbn="346747J">
+        <titulo>El señor de los anillos</titulo>
+        <autor>J. R. R. Tolkien</autor>
+        <anio>1949</anio>
+        <genero>Fantasia</genero>
+        <disponible>False</disponible>
+        <prestamos>
+            <prestamo id="3" usuario="Alberto" fecha="2026/02/26" dias="6"/>
+            <prestamo id="4" usuario="Lucia" fecha="2026/02/26" dias="10"/>
+            <prestamo id="5" usuario="Roberto" fecha="2026/02/26" dias="2"/>
+        </prestamos>
+    </libro>
+    <libro id="3" isbn="112233A">
+        <titulo>Cien años de soledad</titulo>
+        <autor>Gabriel Garcia Marquez</autor>
+        <anio>1967</anio>
+        <genero>Realismo Magico</genero>
+        <disponible>True</disponible>
+        <prestamos>
+            <prestamo id="6" usuario="Maria" fecha="2026/03/01" dias="14"/>
+        </prestamos>
+    </libro>
+    <libro id="4" isbn="445566B">
+        <titulo>Don Quijote de la Mancha</titulo>
+        <autor>Miguel de Cervantes</autor>
+        <anio>1605</anio>
+        <genero>Novela</genero>
+        <disponible>True</disponible>
+        <prestamos/>
+    </libro>
+</biblioteca>
