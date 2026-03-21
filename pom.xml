@@ -35,9 +35,26 @@
 
   <build>
     <resources>
+      <!--
+        Recurso 1: el XML de datos queda en la raiz del classpath como
+        "resources/biblioteca.xml" (mantiene compatibilidad con codigo legacy)
+        Y TAMBIEN se copia sin targetPath para que sea accesible como
+        "/biblioteca.xml" desde el classpath root.
+      -->
       <resource>
         <directory>src/main/java/resources</directory>
         <targetPath>resources</targetPath>
+      </resource>
+      <!--
+        Recurso 2: copia adicional en la raiz del classpath para
+        getResourceAsStream("biblioteca.xml") sin prefijo.
+      -->
+      <resource>
+        <directory>src/main/java/resources</directory>
+      </resource>
+      <!-- Recursos estandar de Maven (si hubiera alguno en src/main/resources) -->
+      <resource>
+        <directory>src/main/resources</directory>
       </resource>
     </resources>
 

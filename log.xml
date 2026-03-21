@@ -1,3 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <log>
+  <operacion>
+    <tipo>insercion_libro</tipo>
+    <detalle>Insertado libro ID=5 Titulo='Hola'</detalle>
+    <usuario>sistema</usuario>
+    <fecha_hora>2026-03-21T16:59:16</fecha_hora>
+  </operacion>
+  <operacion>
+    <tipo>eliminacion_libro</tipo>
+    <detalle>Eliminado libro ID=4 Titulo=Don Quijote de la Mancha</detalle>
+    <usuario>sistema</usuario>
+    <fecha_hora>2026-03-21T16:59:25</fecha_hora>
+  </operacion>
+  <operacion>
+    <tipo>registro_prestamo</tipo>
+    <detalle>Prestamo ID=7 libro ID=1 usuario=Juan</detalle>
+    <usuario>Juan</usuario>
+    <fecha_hora>2026-03-21T16:59:47</fecha_hora>
+  </operacion>
 </log>
